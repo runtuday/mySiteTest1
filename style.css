@@ -1,0 +1,29 @@
+body {
+	background-color: #46f;
+}
+
+a {
+  text-decoration: none;
+}
+
+#container {
+	position: absolute;
+	transform: translate(-50%,-50%);
+	text-align: center;
+	left: 50%;
+	top: 50%;
+	font-family: Calibri;
+	font-size: 4vw;
+	font-weight: bold;
+}
+
+#img {
+	width: 35%;
+	border: 5px solid white;
+	border-radius: 50%;
+}
+
+#name {
+	color: white;
+}
+
